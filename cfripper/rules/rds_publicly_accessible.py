@@ -37,7 +37,7 @@ class RDSInstancePubliclyAccessibleRule(Rule):
         |:-------------:|:----------:|:--------------------------------------------------------------:|
         |`config`       | `Config`   | `config` variable available inside the rule                    |
         |`extras`       | `dict`     | `extras` variable available inside the rule                    |
-        |`logical_id`   | str        | ID used in Cloudformation to refer the resource being analysed |
+        |`logical_id`   | str        | ID used in CloudFormation to refer the resource being analysed |
         |`resource`     | `Resource` | RDS resource that is being addressed                           |
     """
 
