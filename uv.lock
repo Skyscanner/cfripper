@@ -1367,14 +1367,14 @@ wheels = [
 
 [[package]]
 name = "pycfmodel"
-version = "2.1.4"
+version = "2.1.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/84/a2/8fc7de33379cbb443ed4efe3f8f2178397a3bf4528d0c4d8e5c5654a91a8/pycfmodel-2.1.4.tar.gz", hash = "sha256:61f345dd203a6f0dd4d29fa18a815d17e6639ac93d3196072ca1c1d7f7647225", size = 313210, upload-time = "2026-10-27T10:56:47.752Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/14/3d/8e88972b3e370d35597a1fa4b748dc3cbbc3741590a9869fc3d1c69d3186/pycfmodel-2.1.5.tar.gz", hash = "sha256:f145e3df3fdbe56a1244aa4179724e2088a111f31f2cc427b225e37f1fd22a69", size = 313951, upload-time = "2026-11-09T11:19:30.914Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9f/20/d7be9ee255a76d98afe1fcc0e105c7b4148bfa29ab6d90011c4745e80284/pycfmodel-2.1.4-py3-none-any.whl", hash = "sha256:bbe8232d89bd8aa0b68be6087e3ca3b93c554b82ec002b74036f5d41380d7367", size = 197504, upload-time = "2026-10-27T10:56:46.672Z" },
+    { url = "https://files.pythonhosted.org/packages/95/77/efa835d1cdf98c7fb3d633a937b4a0c0be0f151217fd1f4b042cebbc8d82/pycfmodel-2.1.5-py3-none-any.whl", hash = "sha256:d54c327f463dec02b5f2b66d3d05842095bee09a69501b8f36a59888153072fb", size = 198304, upload-time = "2026-11-09T11:19:29.701Z" },
 ]
 
 [[package]]
