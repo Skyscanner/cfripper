@@ -57,6 +57,7 @@ dev = [
     "pytest-cov>=2.5.1",
     "pytest>=3.6",
     "ruff>=0.7.0",
+    "setuptools>=84.1",
     "twine>=6.0.0",
 ]
 docs = [
