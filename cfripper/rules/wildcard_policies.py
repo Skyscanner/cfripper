@@ -112,7 +112,7 @@ class SNSTopicPolicyWildcardActionRule(GenericWildcardPolicyRule):
     """
     Soon to be replaced by `GenericResourceWildcardPolicyRule`.
 
-    Checks for use of the wildcard `*` character in the Actions of Policy Documents of SQS Queue Policies.
+    Checks for use of the wildcard `*` character in the Actions of Policy Documents of SNS Topic Policies.
     This rule is a subclass of `GenericWildcardPolicyRule`.
 
     Filters context:

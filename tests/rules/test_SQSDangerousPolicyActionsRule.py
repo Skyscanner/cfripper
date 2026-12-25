@@ -21,7 +21,7 @@ def test_sqs_dangerous_policy_actions(sqs_policy):
         [
             Failure(
                 granularity=RuleGranularity.ACTION,
-                reason="SQS Queue policy QueuePolicyPublic1 should not not include the following dangerous actions: ['sqs:AddPermission', 'sqs:CreateQueue', 'sqs:DeleteQueue', 'sqs:RemovePermission', 'sqs:TagQueue']",
+                reason="SQS Queue policy QueuePolicyPublic1 should not include the following dangerous actions: ['sqs:AddPermission', 'sqs:CreateQueue', 'sqs:DeleteQueue', 'sqs:RemovePermission', 'sqs:TagQueue']",
                 risk_value=RuleRisk.MEDIUM,
                 rule="SQSDangerousPolicyActionsRule",
                 rule_mode=RuleMode.BLOCKING,
@@ -37,7 +37,7 @@ def test_sqs_dangerous_policy_actions(sqs_policy):
             ),
             Failure(
                 granularity=RuleGranularity.ACTION,
-                reason="SQS Queue policy QueuePolicyPublic2 should not not include the following dangerous actions: ['sqs:AddPermission', 'sqs:CreateQueue', 'sqs:DeleteQueue', 'sqs:RemovePermission', 'sqs:TagQueue']",
+                reason="SQS Queue policy QueuePolicyPublic2 should not include the following dangerous actions: ['sqs:AddPermission', 'sqs:CreateQueue', 'sqs:DeleteQueue', 'sqs:RemovePermission', 'sqs:TagQueue']",
                 risk_value=RuleRisk.MEDIUM,
                 rule="SQSDangerousPolicyActionsRule",
                 rule_mode=RuleMode.BLOCKING,
@@ -53,7 +53,7 @@ def test_sqs_dangerous_policy_actions(sqs_policy):
             ),
             Failure(
                 granularity=RuleGranularity.ACTION,
-                reason="SQS Queue policy QueuePolicyPublic3 should not not include the following dangerous actions: ['sqs:AddPermission', 'sqs:CreateQueue', 'sqs:DeleteQueue', 'sqs:RemovePermission', 'sqs:TagQueue']",
+                reason="SQS Queue policy QueuePolicyPublic3 should not include the following dangerous actions: ['sqs:AddPermission', 'sqs:CreateQueue', 'sqs:DeleteQueue', 'sqs:RemovePermission', 'sqs:TagQueue']",
                 risk_value=RuleRisk.MEDIUM,
                 rule="SQSDangerousPolicyActionsRule",
                 rule_mode=RuleMode.BLOCKING,
@@ -69,7 +69,7 @@ def test_sqs_dangerous_policy_actions(sqs_policy):
             ),
             Failure(
                 granularity=RuleGranularity.ACTION,
-                reason="SQS Queue policy QueuePolicyPublic4 should not not include the following dangerous actions: ['sqs:AddPermission', 'sqs:CreateQueue', 'sqs:DeleteQueue', 'sqs:RemovePermission', 'sqs:TagQueue']",
+                reason="SQS Queue policy QueuePolicyPublic4 should not include the following dangerous actions: ['sqs:AddPermission', 'sqs:CreateQueue', 'sqs:DeleteQueue', 'sqs:RemovePermission', 'sqs:TagQueue']",
                 risk_value=RuleRisk.MEDIUM,
                 rule="SQSDangerousPolicyActionsRule",
                 rule_mode=RuleMode.BLOCKING,
