@@ -21,7 +21,7 @@ def test_sns_dangerous_policy_actions(sqs_policy):
         [
             Failure(
                 granularity=RuleGranularity.ACTION,
-                reason="SNS Topic policy mysnspolicyA should not not include the following dangerous actions: ['sns:AddPermission', 'sns:RemovePermission', 'sns:TagResource', 'sns:UntagResource']",
+                reason="SNS Topic policy mysnspolicyA should not include the following dangerous actions: ['sns:AddPermission', 'sns:RemovePermission', 'sns:TagResource', 'sns:UntagResource']",
                 risk_value=RuleRisk.MEDIUM,
                 rule="SNSTopicDangerousPolicyActionsRule",
                 rule_mode=RuleMode.BLOCKING,

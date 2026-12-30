@@ -113,7 +113,7 @@ class SQSDangerousPolicyActionsRule(BaseDangerousPolicyActions):
     {BaseDangerousPolicyActions.DEFAULT_FILTERS_CONTEXT}
     """
 
-    REASON = "SQS Queue policy {} should not not include the following dangerous actions: {}"
+    REASON = "SQS Queue policy {} should not include the following dangerous actions: {}"
     RISK_VALUE = RuleRisk.MEDIUM
     RESOURCE_TYPES = (SQSQueuePolicy,)
 
